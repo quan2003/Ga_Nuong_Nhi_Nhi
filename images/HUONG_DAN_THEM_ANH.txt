@@ -1,0 +1,62 @@
+📸 HƯỚNG DẪN THÊM HÌNH ẢNH - CẬP NHẬT
+========================================
+
+✅ ĐÃ CẬP NHẬT:
+--------------
+- Link Facebook fanpage: https://www.facebook.com/profile.php?id=61582717683448
+- Địa chỉ: 190 Hùng Vương, X. Nam Phước, TP. Đà Nẵng
+- Số điện thoại: 076 676 6248
+- Nút "Đặt Món" đã liên kết với fanpage Facebook
+
+📥 VUI LÒNG THÊM CÁC ẢNH SAU:
+-----------------------------
+
+1. BANNER (ẢNH BẠN ĐÃ CUNG CẤP):
+   Tên file: banner.jpg
+   Mô tả: Ảnh banner chính cho trang Hero
+   Kích thước đề xuất: 1920x1080 pixels
+   ⚠️ Hãy đổi tên ảnh banner bạn vừa gửi thành "banner.jpg" và copy vào thư mục này
+
+2. GA-NUONG-MAM-NHI.JPG:
+   Tên file: ga-nuong-mam-nhi.jpg
+   Mô tả: Hình món Gà Nướng Mắm Nhĩ
+   Kích thước: 800x600 hoặc 1200x900 pixels
+
+3. GA-NUONG-MUOI-OT.JPG:
+   Tên file: ga-nuong-muoi-ot.jpg
+   Mô tả: Hình món Gà Nướng Muối Ớt
+   Kích thước: 800x600 hoặc 1200x900 pixels
+
+4. VIT-QUAY-NGU-VI.JPG:
+   Tên file: vit-quay-ngu-vi.jpg
+   Mô tả: Hình món Vịt Quay Ngũ Vị
+   Kích thước: 800x600 hoặc 1200x900 pixels
+
+5. RESTAURANT.JPG (TÙY CHỌN):
+   Tên file: restaurant.jpg
+   Mô tả: Hình quán (cho phần Giới Thiệu)
+   Kích thước: 800x1000 pixels
+
+📋 CÁCH THÊM ẢNH:
+-----------------
+Bước 1: Đổi tên các file ảnh CHÍNH XÁC như trên
+Bước 2: Copy các file vào thư mục này (d:\Web_A_hai\images\)
+Bước 3: Mở file index.html bằng trình duyệt để xem kết quả
+
+⚠️ LƯU Ý QUAN TRỌNG:
+--------------------
+- Tên file phải viết ĐÚNG, bao gồm cả chữ hoa/thường
+- Không có khoảng trắng trong tên file
+- Sử dụng dấu gạch ngang (-) để ngăn cách các từ
+- Format: JPG hoặc JPEG
+- Nén ảnh để dưới 500KB mỗi ảnh (tải nhanh hơn)
+
+🎯 ƯU TIÊN:
+-----------
+1. banner.jpg (BẮT BUỘC - ảnh nền trang chủ)
+2. ga-nuong-mam-nhi.jpg (BẮT BUỘC - menu)
+3. ga-nuong-muoi-ot.jpg (BẮT BUỘC - menu)
+4. vit-quay-ngu-vi.jpg (BẮT BUỘC - menu)
+5. restaurant.jpg (TÙY CHỌN - giới thiệu)
+
+Sau khi thêm ảnh xong, website sẽ sẵn sàng để đưa lên online! 🚀

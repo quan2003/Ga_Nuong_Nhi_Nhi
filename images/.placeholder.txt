@@ -1,0 +1,31 @@
+📸 HƯỚNG DẪN THÊM HÌNH ẢNH
+=================================
+
+Vui lòng thêm các file hình ảnh sau vào thư mục này:
+
+BẮT BUỘC (cho menu):
+--------------------
+1. ga-nuong-mam-nhi.jpg     - Hình món Gà Nướng Mắm Nhĩ
+2. ga-nuong-muoi-ot.jpg     - Hình món Gà Nướng Muối Ớt  
+3. vit-quay-ngu-vi.jpg      - Hình món Vịt Quay Ngũ Vị
+
+TÙY CHỌN:
+---------
+4. restaurant.jpg           - Hình quán (phần Giới Thiệu)
+5. pattern.png             - Pattern trang trí (có thể bỏ qua)
+
+KHUYẾN NGHỊ:
+-----------
+- Kích thước: 800x600px hoặc 1200x900px (món ăn)
+- Format: JPG hoặc PNG
+- Dung lượng: Dưới 500KB/ảnh
+- Chất lượng: Rõ nét, màu sắc đẹp
+- Ánh sáng: Tự nhiên, tươi sáng
+
+LƯU Ý:
+------
+- Tên file phải CHÍNH XÁC như trên
+- Viết thường, không dấu
+- Sử dụng dấu gạch ngang (-) thay vì khoảng trắng
+
+Sau khi thêm ảnh xong, bạn có thể xóa file này!
